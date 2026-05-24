@@ -1,0 +1,19 @@
+# Compiled binaries and executables
+*.exe
+*.o
+*.obj
+database_core.exe
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
